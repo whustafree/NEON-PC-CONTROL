@@ -1,5 +1,7 @@
 # NEON PC CONTROL
 
+Repositorio: https://github.com/whustafree/NEON-PC-CONTROL (privado)
+
 Centro de control remoto para PC Windows desde un teléfono Android, por Wi-Fi local o cable USB.
 Interfaz HUD ciberpunk (cian/rosa/amarillo), telemetría **real** y comandos **reales** (sin servidores externos).
 
