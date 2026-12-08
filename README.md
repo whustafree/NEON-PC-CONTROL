@@ -1,9 +1,34 @@
 # NEON PC CONTROL
 
-Repositorio: https://github.com/whustafree/NEON-PC-CONTROL (privado)
+Repositorio público: https://github.com/whustafree/NEON-PC-CONTROL
 
 Centro de control remoto para PC Windows desde un teléfono Android, por Wi-Fi local o cable USB.
-Interfaz HUD ciberpunk (cian/rosa/amarillo), telemetría **real** y comandos **reales** (sin servidores externos).
+Telemetría **real** y comandos **reales** (sin servidores externos).
+
+## Descargas: ¿qué archivo necesito?
+
+Todo está en la sección de descargas:
+https://github.com/whustafree/NEON-PC-CONTROL/releases/tag/v1.0.0
+
+| Archivo | Qué es | Cuándo usarlo | Cómo se usa |
+|---|---|---|---|
+| **NEON-PC-CONTROL-Setup.exe** | Instalador completo para Windows | La primera vez, al reinstalar o al pasar el sistema a otro PC | Doble clic y **ejecutar como administrador**. Instala el servidor, la ventana de control, el APK, los sensores (LibreHardwareMonitor), el firewall, los accesos directos y el inicio con Windows. |
+| **NEON-PC-CONTROL.exe** | Programa suelto, sin instalación | Cuando ya está instalado y solo quieres abrirlo, o para probarlo sin instalar | Doble clic. Se abre una ventana con el PIN, la IP y la telemetría en vivo. **No instala nada ni crea accesos directos.** |
+| **NEON-PC-CONTROL.apk** | App para el teléfono Android | Para controlar el PC desde el móvil | Pásala al móvil e instálala. Dentro de la app emparejas con el PIN que muestra la ventana de Windows. |
+| **version.txt** | Indica la versión (`1.0.0`) | Para saber si hay una versión más nueva | Se lee con un editor de texto; no se ejecuta. |
+
+**Resumen rápido:** ¿quieres abrir el programa ahora? → `NEON-PC-CONTROL.exe`.
+¿Quieres instalar todo desde cero? → `NEON-PC-CONTROL-Setup.exe`.
+¿Quieres la app del celular? → `NEON-PC-CONTROL.apk`.
+
+### Puesta en marcha recomendada
+
+1. Windows: ejecuta **NEON-PC-CONTROL-Setup.exe** como administrador (una sola vez).
+2. Móvil: instala **NEON-PC-CONTROL.apk**.
+3. Conecta el móvil por USB o usa Wi-Fi; en la app pulsa **Emparejar** e introduce el PIN que aparece en la ventana de Windows.
+4. La app conecta por USB y, si el cable falla, cambia sola a Wi‑Fi.
+
+Si solo quieres probar sin instalar: abre `NEON-PC-CONTROL.exe` y usa la app con el PIN que muestra esa ventana.
 
 ## Estructura
 
