@@ -1,0 +1,30 @@
+# Compilados y artefactos enormes
+build/
+dist/
+*.exe
+*.apk
+*.aps
+
+# Configuración local de Android (ruta del SDK de esta máquina)
+neon_android/local.properties
+neon_android/.gradle/
+neon_android/app/build/
+neon_android/.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs y datos locales
+*.log
+server.log
+config.json
+history.db
+
+# Sistema
+.DS_Store
+Thumbs.db
